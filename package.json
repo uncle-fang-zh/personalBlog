@@ -1,0 +1,43 @@
+{
+  "name": "my-blog",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "cf:build": "npx @opennextjs/cloudflare build",
+    "preview": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:execute": "npx wrangler d1 execute nbplus --local --file=./migrations/0001_init.sql",
+    "db:execute:remote": "npx wrangler d1 execute nbplus --remote --file=./migrations/0001_init.sql"
+  },
+  "dependencies": {
+    "@opennextjs/cloudflare": "^1.0.0",
+    "@tiptap/extension-image": "^2.6.6",
+    "@tiptap/extension-link": "^2.6.6",
+    "@tiptap/extension-placeholder": "^2.6.6",
+    "@tiptap/pm": "^2.6.6",
+    "@tiptap/react": "^2.6.6",
+    "@tiptap/starter-kit": "^2.6.6",
+    "next": "15.5.20",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.0.0",
+    "@types/node": "^20.14.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.19",
+    "esbuild": "^0.28.1",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "15.5.20",
+    "postcss": "^8.4.40",
+    "tailwindcss": "^3.4.7",
+    "typescript": "^5.5.4",
+    "wrangler": "^4.86.0"
+  }
+}
